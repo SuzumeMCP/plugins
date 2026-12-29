@@ -3,23 +3,29 @@
 </p>
 
 <h1 align="center">SuzumeMCP</h1>
-<p align="center"><b>🧸 plugins — 公式＆コミュニティプラグインのレジストリ</b></p>
+<p align="center"><b>🧸 plugins — Registry of official and community plugins</b></p>
 
 <p align="center">
-  <a href="https://suzumemcp.dttjp.com">🌐 公式サイト</a> ・
+  <a href="https://suzumemcp.dttjp.com">🌐 Official site</a> ・
   <a href="https://github.com/SuzumeMCP">♡ GitHub Organization</a> ・
   <a href="https://github.com/SuzumeMCP/suzumemcp/releases">🎁 Releases</a> ・
   <a href="https://github.com/SuzumeMCP/plugins">🧸 Plugins</a>
 </p>
 
-> 🧸 **SuzumeMCP の公式＆コミュニティプラグインの目次・レジストリ** リポジトリです。
+<p align="center">
+  <b>English</b> ・ <a href="README.ja.md">日本語</a>
+</p>
+
+> 🧸 This is the repository for **SuzumeMCP's official and community plugin index — the registry**.
 >
-> ✨ *MCP を、どの端末からでも。*
+> ✨ *MCP, from any device.*
 
-## ✨ plugins について
+> 🚧 **SuzumeMCP is self-hosted only.** There is NO official cloud, hosted, or SaaS edition. See the "Self-hosted only" section below and [NOTICE](NOTICE) for the trademark terms.
 
-- 📒 レジストリ本体: [`registry.json`](registry.json)（現在は空の初期状態）
-- 🧩 個別プラグインは `SuzumeMCP/plugin-<name>` リポジトリ、コミュニティプラグインは任意の公開リポジトリで管理します
+## ✨ About plugins
+
+- 📒 Registry body: [`registry.json`](registry.json) (currently empty, the initial state)
+- 🧩 Individual plugins live in `SuzumeMCP/plugin-<name>` repositories; community plugins may live in any public repository
 
 ## 📒 registry.json
 
@@ -30,36 +36,44 @@
 }
 ```
 
-- `schema_version`: レジストリ形式のバージョン（現在 `1`）
-- `plugins`: 登録プラグインの配列（初期状態は空）
+- `schema_version`: version of the registry format (currently `1`)
+- `plugins`: array of registered plugins (empty in the initial state)
 
-### 📝 エントリの想定フィールド
+### 📝 Planned entry fields
 
-プラグインを登録するときは、各エントリに次の情報を含めます（確定時にスキーマを README に追記します）:
+When registering a plugin, include the following information in each entry (once the schema is finalized, it will be documented in this README):
 
-| フィールド | 説明 |
+| Field | Description |
 | :--- | :--- |
-| `id` | プラグインの一意な識別子（例: `discord-bridge`） |
-| `name` | 表示名 |
-| `description` | 説明 |
-| `kind` | `official` または `community` |
-| `repo` | リポジトリ URL（公式は `https://github.com/SuzumeMCP/plugin-<name>`） |
-| `language` | 実装言語（例: `Go`, `TypeScript`, `Python`） |
-| `license` | ライセンス（例: `MIT`） |
-| `versions` | 対応する SuzumeMCP のバージョン範囲 |
+| `id` | Unique identifier of the plugin (e.g. `discord-bridge`) |
+| `name` | Display name |
+| `description` | Description |
+| `kind` | `official` or `community` |
+| `repo` | Repository URL (official: `https://github.com/SuzumeMCP/plugin-<name>`) |
+| `language` | Implementation language (e.g. `Go`, `TypeScript`, `Python`) |
+| `license` | License (e.g. `Apache-2.0`) |
+| `versions` | Supported SuzumeMCP version range |
 
-## 🙋 プラグインの要望・登録リクエスト
+## 🙋 Plugin requests and registry entries
 
-- 新規プラグインの要望、既存プラグインの登録は、このリポジトリの Issue で **Plugin Request** テンプレートから作成してください
-- 変更は Pull Request で `registry.json` を更新する形で行い、メンテナーがレビュー・マージします
+- For a new plugin request or to register an existing plugin, open an Issue in this repository using the **Plugin Request** template
+- Changes are made by updating `registry.json` in a Pull Request; maintainers review and merge it
 
-## 🔗 関連リンク
+## 🔗 Related links
 
-- 🏠 総括・仕様: <https://github.com/SuzumeMCP/suzumemcp>
-- 📚 アーキテクチャ確定仕様: <https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md>
-- 🌐 公式サイト: <https://suzumemcp.dttjp.com>
-- [コントリビューションガイド](https://github.com/SuzumeMCP/.github/blob/main/CONTRIBUTING.md) · [サポート](https://github.com/SuzumeMCP/.github/blob/main/SUPPORT.md) · [セキュリティ](https://github.com/SuzumeMCP/.github/blob/main/SECURITY.md)
+- 🏠 Overview & specs: <https://github.com/SuzumeMCP/suzumemcp>
+- 📚 Confirmed architecture spec: <https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md>
+- 🌐 Official site: <https://suzumemcp.dttjp.com>
+- [Contributing guide](https://github.com/SuzumeMCP/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/SuzumeMCP/.github/blob/main/SUPPORT.md) · [Security](https://github.com/SuzumeMCP/.github/blob/main/SECURITY.md)
 
-## 📜 ライセンス
+## 🐤 Self-hosted only
 
-MIT — Copyright (c) 2026 SuzumeMCP Contributors
+SuzumeMCP is **self-hosted software**. There is **no official cloud, hosted, or managed SaaS edition** of SuzumeMCP, and the SuzumeMCP Organization does not operate or endorse any third-party hosted service that uses the SuzumeMCP name.
+
+- ✅ Running SuzumeMCP on your own servers, modifying it, embedding it in your own products, or offering it to your own customers or employees is welcome under the Apache License 2.0 — including use by reputable companies.
+- ⚠️ If you run a service based on SuzumeMCP, do not present it as an official SuzumeMCP service or imply endorsement, partnership, or affiliation.
+- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [NOTICE](NOTICE).
+
+## 📜 License
+
+**Apache License 2.0** — Copyright 2026 SuzumeMCP Contributors. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

@@ -1,4 +1,15 @@
 {
   "schema_version": 1,
-  "nodes": []
+  "nodes": [
+    {
+      "id": "windows",
+      "name": "Windows Node",
+      "description": "Official Windows Node for SuzumeMCP (SNP v0.2.0) — headless node implementing std.node.*, std.shell.exec and std.fs.*, plus an optional GUI command.",
+      "kind": "official",
+      "repo": "https://github.com/SuzumeMCP/node-windows",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "versions": ">=0.1.0 <0.2.0"
+    }
+  ]
 }
